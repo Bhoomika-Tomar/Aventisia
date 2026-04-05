@@ -3,13 +3,14 @@
 ## ⚙️ Setup Instructions
 
 1. Clone the repository
-   git clone 
-   cd your-repo-name/backend
+   git clone https://github.com/Bhoomika-Tomar/Aventisia
+   
+   cd Aventisia/backend
 
-2. Install dependencies
+3. Install dependencies
    pip install -r requirements.txt
 
-3. Create `.env` file inside backend folder
+4. Create `.env` file inside backend folder
    Add your GitHub token:
    GITHUB_TOKEN=your_github_personal_access_token
 
